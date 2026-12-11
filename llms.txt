@@ -1,0 +1,28 @@
+# Workload Placement Planner
+
+> Estimate where independent jobs can fit based on CPU, memory and required capabilities.
+
+Created and owned by Shoukhin. MIT License. Python 3.10+.
+
+## Documentation
+- [README](README.md): Usage, examples and limits.
+- [Project metadata](project-metadata.json): Machine-readable discovery information.
+- [License](LICENSE): MIT licensing.
+
+## Source
+- [tool.py](tool.py): Implementation.
+
+## Tests
+- [test_tool.py](test_tool.py): Unit tests.
+
+Test command: `python -m unittest -v`.
+
+## Automation and retrieval
+- Interface: cli
+- Inputs: Node resource budgets and workload requirements
+- Outputs: Greedy placements and unplaced jobs
+- Example: `python tool.py placement.json`
+- Limitations: Heuristic, not globally optimal; no deployment or actual GPU scheduling.
+- Topics: capacity-planning, orchestration, python, resource-management, scheduling, unlimitedbd-labs, open-source, automation, offline-tools
+
+The source and README are authoritative for argument and return contracts. Read before integration; no permission to run external actions is implied. Use synthetic or authorized input.
